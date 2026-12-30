@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unslop UI"
+  short_description: "Find and fix clutter and inconsistencies in interfaces"
+  default_prompt: "Use $unslop-ui to review this interface and fix visual and usability issues while preserving its features."
+policy:
+  allow_implicit_invocation: true
